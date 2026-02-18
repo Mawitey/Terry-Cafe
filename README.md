@@ -1,14 +1,14 @@
 # Terry-Cafe
 
-🔗 ### Live Website:
+### 🔗 Live Website:
 https://terrycaffe.com
 
-📌 # Project Overview
+## 📌 Project Overview
 
 This project represents the design, development, and deployment of the Terry Caffe business website — a production WordPress site built for a local bakery in Columbus, Ohio.
 The website provides customers with menu information, location details, directions, and an easy way to connect with the business online.
 
-🎯 # Objectives
+## 🎯 Objectives
 
 Establish a professional online presence for a local small business
 
@@ -20,7 +20,7 @@ Optimize performance, accessibility, and SEO
 
 Deploy and maintain the site in a live hosting environment
 
-🛠️ # Technologies Used
+## 🛠️ Technologies Used
 
 WordPress CMS
 
@@ -40,7 +40,7 @@ Responsive Design Techniques
 
 Basic SEO Optimization
 
-💼 # My Role
+## 💼 My Role
 
 I was responsible for the full lifecycle of the project:
 
@@ -60,14 +60,14 @@ Deployment to production
 
 Ongoing maintenance and updates
 
-🌐 # Deployment
+## 🌐 Deployment
 
 The site is live and accessible at:
 👉 https://terrycaffe.com
 
 Hosted on SiteGround with domain managed via Namecheap.
 
-📷 # Features
+## 📷 Features
 
 Clean, modern landing page for bakery branding
 
